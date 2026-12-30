@@ -4,14 +4,14 @@ A light Windows app for AniList: your anime and manga lists, discovery, calendar
 
 ## Install
 
-1. Download [EatAniManga-Kurulum.msi](https://github.com/oghuzderler/eatanimanga/releases/latest/download/EatAniManga-Kurulum.msi) and double-click it. No administrator rights are needed; the app is installed for your account only and opens by itself.
+1. Download [EatAniManga-Setup.msi](https://github.com/oghuzderler/eatanimanga/releases/latest/download/EatAniManga-Setup.msi) and double-click it. No administrator rights are needed; the app is installed for your account only and opens by itself.
 2. Windows may warn about an unknown publisher, because the file is not signed with a certificate. Choose **More info → Run anyway** to continue.
 
 Requires 64-bit Windows 10 or 11 and WebView2, which comes with Windows 11.
 
 To remove it: **Settings → Apps → EatAniManga → Uninstall**.
 
-The app starts in Turkish. To switch, open **Ayarlar → Hesap ve uygulama** and pick **English** as the language.
+The app is in English. Turkish is available under **Settings → Account and app**.
 
 ## Updates
 
